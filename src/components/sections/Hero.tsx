@@ -8,7 +8,7 @@ type HeroProps = {
 export default function Hero({
   name = 'Grace Chung',
   headline = 'Frontend Developer',
-  subheadline = 'Building clean, user-focused web experiences.',
+  subheadline = 'I build user-focused web applications and enjoy bridging design, business needs, and development to create meaningful digital experiences.',
   resumeHref = '/resume.pdf',
 }: HeroProps) {
   return (

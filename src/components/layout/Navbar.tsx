@@ -6,8 +6,8 @@ type NavbarProps = {
 export default function Navbar({ links, resumeHref = '/resume.pdf' }: NavbarProps) {
   const items = links ?? [
     { label: 'About', href: '#about' },
+	{ label: 'Projects', href: '#projects' },
     { label: 'Experience', href: '#experience' },
-    { label: 'Projects', href: '#projects' },
   ]
 
   return (
